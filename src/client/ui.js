@@ -18,7 +18,7 @@ export function connectDialog(id, secret) {
   const dialog = document.createElement("dialog");
   dialog.className = "fiend-dialog";
   dialog.setAttribute("aria-labelledby", "connect-title");
-  dialog.innerHTML = `<h2 id="connect-title">Connect agent</h2><p>works best in <a href="http://claw.ai/v2">claw2</a></p><code></code><p class="context"></p><div class="actions"><button class="fiend-button close">Close</button><button class="fiend-button primary copy">Copy prompt</button></div>`;
+  dialog.innerHTML = `<h2 id="connect-title">Connect agent</h2><p>works best in <a href="http://claw.sc/v2">claw2</a></p><code></code><p class="context"></p><div class="actions"><button class="fiend-button close">Close</button><button class="fiend-button primary copy">Copy prompt</button></div>`;
   dialog.querySelector("code").textContent = prompt;
   dialog.querySelector(".context").textContent = secret ? "Paste this into your agent. The copied prompt includes this scene’s edit access." : "Paste this prompt into your agent to get started.";
   dialog.querySelector(".close").onclick = () => dialog.close();
